@@ -1,10 +1,11 @@
 [Appearance]
 AutoHideTabBar=true
-BackgroundOpacity=0.92
-ColorScheme=user:499166a5-d4c2-4c8d-83dd-c49b7d2ea2bb.colorscheme
+BackgroundOpacity=0.91
+ColorScheme=user:20d6d732-533b-4092-943f-4a7c18533a12.colorscheme
 FontFamily=CaskaydiaMono Nerd Font Mono
 FontPointSize=11
+ShowScrollBar=false
 UseSystemFont=false
 
 [Presets]
-DefaultPreset=file:///home/juha/.var/app/org.kde.kwi/data/kwi/presets/e6b45146-6a60-4f1a-87d6-520ded058abb.preset
+DefaultPreset=file:///var/home/inffy/.var/app/org.kde.kwi/data/kwi/presets/cc224862-d67d-4c5c-85e1-c7d7bc74f071.preset

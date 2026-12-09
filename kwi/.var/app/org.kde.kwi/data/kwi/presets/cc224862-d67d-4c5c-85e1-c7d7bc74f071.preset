@@ -1,0 +1,10 @@
+[General]
+Format=KwiLaunchPreset
+Name=juha
+Version=1
+
+[Launch]
+Command=zsh,-l
+Directory=
+DirectoryMode=Current
+Environment=
