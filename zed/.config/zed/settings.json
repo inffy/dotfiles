@@ -5,6 +5,9 @@
     // - "system": Use the theme that corresponds to the system's appearance
     // - "light": Use the theme indicated by the "light" field
     // - "dark": Use the theme indicated by the "dark" field
+    "session": {
+        "restore_unsaved_buffers": false
+    },
     "cli_default_open_behavior": "new_window",
     "agent_servers": {
         "claude-acp": {
@@ -139,7 +142,7 @@
     // Whether to confirm before quitting Zed.
     "confirm_quit": false,
     // Whether to restore last closed project when fresh Zed instance is opened.
-    "restore_on_startup": "last_session",
+    "restore_on_startup": "empty_tab",
     // Whether to attempt to restore previous file's state when opening it again.
     // The state is stored per pane.
     // When disabled, defaults are applied instead of the state restoration.
