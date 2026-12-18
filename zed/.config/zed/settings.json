@@ -142,7 +142,7 @@
     // Whether to confirm before quitting Zed.
     "confirm_quit": false,
     // Whether to restore last closed project when fresh Zed instance is opened.
-    "restore_on_startup": "empty_tab",
+    "restore_on_startup": "launchpad",
     // Whether to attempt to restore previous file's state when opening it again.
     // The state is stored per pane.
     // When disabled, defaults are applied instead of the state restoration.
